@@ -1338,5 +1338,37 @@
   "key": "vs-omnisend-sendpulse",
   "slug": "omnisend-vs-sendpulse-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-11-29",
+  "key": "review-creative-fuel",
+  "prog": "creative-fuel",
+  "slug": "creative-fuel-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "engagebay",
+  "b": "timelinesai",
+  "cat": "CRM",
+  "date": "2026-11-29",
+  "key": "vs-engagebay-timelinesai",
+  "slug": "engagebay-vs-timelinesai-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-11-29",
+  "key": "review-invoice-ninja",
+  "prog": "invoice-ninja",
+  "slug": "invoice-ninja-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "swooni",
+  "b": "sakari",
+  "cat": "Communication",
+  "date": "2026-11-29",
+  "key": "vs-swooni-sakari",
+  "slug": "swooni-vs-sakari-affiliate-program",
+  "type": "vs"
  }
 ]
