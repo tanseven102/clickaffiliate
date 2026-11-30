@@ -1370,5 +1370,34 @@
   "key": "vs-swooni-sakari",
   "slug": "swooni-vs-sakari-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "week-2026-49",
+  "slug": "new-affiliate-programs-week-49-2026",
+  "type": "week"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "review-keywords-everywhere",
+  "prog": "keywords-everywhere",
+  "slug": "keywords-everywhere-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "valuedge",
+  "b": "fair-value-calculator",
+  "cat": "Finance",
+  "date": "2026-11-30",
+  "key": "vs-valuedge-fair-value-calculator",
+  "slug": "valuedge-vs-fair-value-calculator-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "review-ki-websitebuilder-pro",
+  "prog": "ki-websitebuilder-pro",
+  "slug": "ki-websitebuilder-pro-affiliate-program-review",
+  "type": "review"
  }
 ]
