@@ -1399,5 +1399,37 @@
   "prog": "ki-websitebuilder-pro",
   "slug": "ki-websitebuilder-pro-affiliate-program-review",
   "type": "review"
+ },
+ {
+  "cat": "AI",
+  "date": "2026-12-01",
+  "key": "best-ai-2026-12",
+  "slug": "best-ai-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
+ },
+ {
+  "date": "2026-12-01",
+  "key": "review-cartoonize",
+  "prog": "cartoonize",
+  "slug": "cartoonize-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "boomerang",
+  "b": "qr-lion",
+  "cat": "Marketing",
+  "date": "2026-12-01",
+  "key": "vs-boomerang-qr-lion",
+  "slug": "boomerang-vs-qr-lion-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "cat": "Productivity",
+  "date": "2026-12-01",
+  "key": "best-productivity-2026-12",
+  "slug": "best-productivity-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
  }
 ]
