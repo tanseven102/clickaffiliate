@@ -1463,5 +1463,37 @@
   "slug": "best-developer-tools-affiliate-programs-december-2026",
   "thang": "2026-12",
   "type": "best"
+ },
+ {
+  "cat": "Infrastructure",
+  "date": "2026-12-04",
+  "key": "best-infrastructure-2026-12",
+  "slug": "best-infrastructure-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
+ },
+ {
+  "date": "2026-12-04",
+  "key": "review-droply",
+  "prog": "droply",
+  "slug": "droply-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "proxyscrape",
+  "b": "droply",
+  "cat": "Infrastructure",
+  "date": "2026-12-04",
+  "key": "vs-proxyscrape-droply",
+  "slug": "proxyscrape-vs-droply-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "cat": "Sales",
+  "date": "2026-12-04",
+  "key": "best-sales-2026-12",
+  "slug": "best-sales-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
  }
 ]
