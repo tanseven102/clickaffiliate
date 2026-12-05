@@ -1495,5 +1495,37 @@
   "slug": "best-sales-affiliate-programs-december-2026",
   "thang": "2026-12",
   "type": "best"
+ },
+ {
+  "cat": "Security",
+  "date": "2026-12-05",
+  "key": "best-security-2026-12",
+  "slug": "best-security-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
+ },
+ {
+  "date": "2026-12-05",
+  "key": "review-lunacal",
+  "prog": "lunacal",
+  "slug": "lunacal-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "clozure",
+  "b": "pgos",
+  "cat": "Business Operations",
+  "date": "2026-12-05",
+  "key": "vs-clozure-pgos",
+  "slug": "clozure-vs-pgos-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "cat": "Design",
+  "date": "2026-12-05",
+  "key": "best-design-2026-12",
+  "slug": "best-design-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
  }
 ]
