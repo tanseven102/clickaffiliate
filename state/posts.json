@@ -1527,5 +1527,37 @@
   "slug": "best-design-affiliate-programs-december-2026",
   "thang": "2026-12",
   "type": "best"
+ },
+ {
+  "cat": "E-Commerce",
+  "date": "2026-12-06",
+  "key": "best-e-commerce-2026-12",
+  "slug": "best-e-commerce-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "review-metricool",
+  "prog": "metricool",
+  "slug": "metricool-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "zyte",
+  "b": "foragent",
+  "cat": "Developer Tools",
+  "date": "2026-12-06",
+  "key": "vs-zyte-foragent",
+  "slug": "zyte-vs-foragent-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "cat": "Customer Support",
+  "date": "2026-12-06",
+  "key": "best-customer-support-2026-12",
+  "slug": "best-customer-support-affiliate-programs-december-2026",
+  "thang": "2026-12",
+  "type": "best"
  }
 ]
