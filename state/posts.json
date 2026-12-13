@@ -1748,5 +1748,37 @@
   "prog": "voxcharmai",
   "slug": "voxcharmai-affiliate-program-review",
   "type": "review"
+ },
+ {
+  "date": "2026-12-13",
+  "key": "review-renamerx",
+  "prog": "renamerx",
+  "slug": "renamerx-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "warmbox",
+  "b": "benchmark-email",
+  "cat": "Email Marketing",
+  "date": "2026-12-13",
+  "key": "vs-warmbox-benchmark-email",
+  "slug": "warmbox-vs-benchmark-email-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-13",
+  "key": "review-weav",
+  "prog": "weav",
+  "slug": "weav-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "socialpilot",
+  "b": "cutline",
+  "cat": "Social Media",
+  "date": "2026-12-13",
+  "key": "vs-socialpilot-cutline",
+  "slug": "socialpilot-vs-cutline-affiliate-program",
+  "type": "vs"
  }
 ]
