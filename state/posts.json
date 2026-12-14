@@ -1780,5 +1780,34 @@
   "key": "vs-socialpilot-cutline",
   "slug": "socialpilot-vs-cutline-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "week-2026-51",
+  "slug": "new-affiliate-programs-week-51-2026",
+  "type": "week"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "review-zenrows",
+  "prog": "zenrows",
+  "slug": "zenrows-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "mozello",
+  "b": "beehiiv",
+  "cat": "Content Management",
+  "date": "2026-12-14",
+  "key": "vs-mozello-beehiiv",
+  "slug": "mozello-vs-beehiiv-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "review-formilla",
+  "prog": "formilla",
+  "slug": "formilla-affiliate-program-review",
+  "type": "review"
  }
 ]
