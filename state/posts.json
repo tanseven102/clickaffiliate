@@ -1841,5 +1841,37 @@
   "key": "vs-renamerx-aitable-ai",
   "slug": "renamerx-vs-aitable-ai-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-16",
+  "key": "review-leiolai",
+  "prog": "leiolai",
+  "slug": "leiolai-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "moedux",
+  "b": "thomas-market-alerts",
+  "cat": "Finance",
+  "date": "2026-12-16",
+  "key": "vs-moedux-thomas-market-alerts",
+  "slug": "moedux-vs-thomas-market-alerts-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-16",
+  "key": "review-linktwin",
+  "prog": "linktwin",
+  "slug": "linktwin-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "rybbit",
+  "b": "insightful",
+  "cat": "Analytics",
+  "date": "2026-12-16",
+  "key": "vs-rybbit-insightful",
+  "slug": "rybbit-vs-insightful-affiliate-program",
+  "type": "vs"
  }
 ]
