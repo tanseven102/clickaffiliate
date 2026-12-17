@@ -1873,5 +1873,37 @@
   "key": "vs-rybbit-insightful",
   "slug": "rybbit-vs-insightful-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-17",
+  "key": "review-notroa",
+  "prog": "notroa",
+  "slug": "notroa-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "rippling",
+  "b": "krot-io",
+  "cat": "HR & Recruiting",
+  "date": "2026-12-17",
+  "key": "vs-rippling-krot-io",
+  "slug": "rippling-vs-krot-io-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-17",
+  "key": "review-offorte",
+  "prog": "offorte",
+  "slug": "offorte-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "pipeline-crm",
+  "b": "hubspot",
+  "cat": "CRM",
+  "date": "2026-12-17",
+  "key": "vs-pipeline-crm-hubspot",
+  "slug": "pipeline-crm-vs-hubspot-affiliate-program",
+  "type": "vs"
  }
 ]
