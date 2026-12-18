@@ -1905,5 +1905,37 @@
   "key": "vs-pipeline-crm-hubspot",
   "slug": "pipeline-crm-vs-hubspot-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "review-pipeline-crm",
+  "prog": "pipeline-crm",
+  "slug": "pipeline-crm-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "ringcentral",
+  "b": "report-to-santa",
+  "cat": "Communication",
+  "date": "2026-12-18",
+  "key": "vs-ringcentral-report-to-santa",
+  "slug": "ringcentral-vs-report-to-santa-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "review-postall",
+  "prog": "postall",
+  "slug": "postall-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "qr-lion",
+  "b": "banoffee",
+  "cat": "Marketing",
+  "date": "2026-12-18",
+  "key": "vs-qr-lion-banoffee",
+  "slug": "qr-lion-vs-banoffee-affiliate-program",
+  "type": "vs"
  }
 ]
