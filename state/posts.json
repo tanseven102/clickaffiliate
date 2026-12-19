@@ -1937,5 +1937,37 @@
   "key": "vs-qr-lion-banoffee",
   "slug": "qr-lion-vs-banoffee-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-19",
+  "key": "review-riley",
+  "prog": "riley",
+  "slug": "riley-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "dealcheck",
+  "b": "bondpattern",
+  "cat": "SaaS",
+  "date": "2026-12-19",
+  "key": "vs-dealcheck-bondpattern",
+  "slug": "dealcheck-vs-bondpattern-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-19",
+  "key": "review-valuedge",
+  "prog": "valuedge",
+  "slug": "valuedge-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "wapio",
+  "b": "two-rings",
+  "cat": "Communication",
+  "date": "2026-12-19",
+  "key": "vs-wapio-two-rings",
+  "slug": "wapio-vs-two-rings-affiliate-program",
+  "type": "vs"
  }
 ]
