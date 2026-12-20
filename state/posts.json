@@ -1969,5 +1969,37 @@
   "key": "vs-wapio-two-rings",
   "slug": "wapio-vs-two-rings-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-20",
+  "key": "review-generated-photos",
+  "prog": "generated-photos",
+  "slug": "generated-photos-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "droply",
+  "b": "rayobyte",
+  "cat": "Infrastructure",
+  "date": "2026-12-20",
+  "key": "vs-droply-rayobyte",
+  "slug": "droply-vs-rayobyte-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-20",
+  "key": "review-makebook",
+  "prog": "makebook",
+  "slug": "makebook-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "tablejourney",
+  "b": "useful-goods-co",
+  "cat": "E-Commerce",
+  "date": "2026-12-20",
+  "key": "vs-tablejourney-useful-goods-co",
+  "slug": "tablejourney-vs-useful-goods-co-affiliate-program",
+  "type": "vs"
  }
 ]
