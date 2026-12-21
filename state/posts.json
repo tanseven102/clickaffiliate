@@ -2001,5 +2001,34 @@
   "key": "vs-tablejourney-useful-goods-co",
   "slug": "tablejourney-vs-useful-goods-co-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-21",
+  "key": "week-2026-52",
+  "slug": "new-affiliate-programs-week-52-2026",
+  "type": "week"
+ },
+ {
+  "date": "2026-12-21",
+  "key": "review-appsolvik",
+  "prog": "appsolvik",
+  "slug": "appsolvik-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "appsolvik",
+  "b": "barepour",
+  "cat": "E-Commerce",
+  "date": "2026-12-21",
+  "key": "vs-appsolvik-barepour",
+  "slug": "appsolvik-vs-barepour-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-21",
+  "key": "review-pgos",
+  "prog": "pgos",
+  "slug": "pgos-affiliate-program-review",
+  "type": "review"
  }
 ]
