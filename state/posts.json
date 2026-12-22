@@ -2030,5 +2030,37 @@
   "prog": "pgos",
   "slug": "pgos-affiliate-program-review",
   "type": "review"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "review-creatorping",
+  "prog": "creatorping",
+  "slug": "creatorping-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "creative-fuel",
+  "b": "apolthera",
+  "cat": "Social Media",
+  "date": "2026-12-22",
+  "key": "vs-creative-fuel-apolthera",
+  "slug": "creative-fuel-vs-apolthera-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "review-tablejourney",
+  "prog": "tablejourney",
+  "slug": "tablejourney-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "blogify",
+  "b": "surfer-seo",
+  "cat": "AI",
+  "date": "2026-12-22",
+  "key": "vs-blogify-surfer-seo",
+  "slug": "blogify-vs-surfer-seo-affiliate-program",
+  "type": "vs"
  }
 ]
