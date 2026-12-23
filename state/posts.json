@@ -2062,5 +2062,37 @@
   "key": "vs-blogify-surfer-seo",
   "slug": "blogify-vs-surfer-seo-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-23",
+  "key": "review-bonframe",
+  "prog": "bonframe",
+  "slug": "bonframe-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "pgos",
+  "b": "checkin360",
+  "cat": "Business Operations",
+  "date": "2026-12-23",
+  "key": "vs-pgos-checkin360",
+  "slug": "pgos-vs-checkin360-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-23",
+  "key": "review-chamaileon",
+  "prog": "chamaileon",
+  "slug": "chamaileon-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "freshbooks",
+  "b": "guardian-hr",
+  "cat": "HR & Recruiting",
+  "date": "2026-12-23",
+  "key": "vs-freshbooks-guardian-hr",
+  "slug": "freshbooks-vs-guardian-hr-affiliate-program",
+  "type": "vs"
  }
 ]
