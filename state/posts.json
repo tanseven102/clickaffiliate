@@ -2094,5 +2094,37 @@
   "key": "vs-freshbooks-guardian-hr",
   "slug": "freshbooks-vs-guardian-hr-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-24",
+  "key": "review-apolthera",
+  "prog": "apolthera",
+  "slug": "apolthera-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "provide-support",
+  "b": "formilla",
+  "cat": "Customer Support",
+  "date": "2026-12-24",
+  "key": "vs-provide-support-formilla",
+  "slug": "provide-support-vs-formilla-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-24",
+  "key": "review-dealcheck",
+  "prog": "dealcheck",
+  "slug": "dealcheck-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "mailbluster",
+  "b": "chamaileon",
+  "cat": "Email Marketing",
+  "date": "2026-12-24",
+  "key": "vs-mailbluster-chamaileon",
+  "slug": "mailbluster-vs-chamaileon-affiliate-program",
+  "type": "vs"
  }
 ]
