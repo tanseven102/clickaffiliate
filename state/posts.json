@@ -2126,5 +2126,37 @@
   "key": "vs-mailbluster-chamaileon",
   "slug": "mailbluster-vs-chamaileon-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-25",
+  "key": "review-jrney",
+  "prog": "jrney",
+  "slug": "jrney-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "creatorping",
+  "b": "banoffee",
+  "cat": "Marketing",
+  "date": "2026-12-25",
+  "key": "vs-creatorping-banoffee",
+  "slug": "creatorping-vs-banoffee-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-25",
+  "key": "review-doculau",
+  "prog": "doculau",
+  "slug": "doculau-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "mdbootstrap",
+  "b": "zenrows",
+  "cat": "Developer Tools",
+  "date": "2026-12-25",
+  "key": "vs-mdbootstrap-zenrows",
+  "slug": "mdbootstrap-vs-zenrows-affiliate-program",
+  "type": "vs"
  }
 ]
