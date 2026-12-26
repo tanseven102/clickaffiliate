@@ -2158,5 +2158,37 @@
   "key": "vs-mdbootstrap-zenrows",
   "slug": "mdbootstrap-vs-zenrows-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-26",
+  "key": "review-honeycold",
+  "prog": "honeycold",
+  "slug": "honeycold-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "honeycold",
+  "b": "snitcher",
+  "cat": "Sales",
+  "date": "2026-12-26",
+  "key": "vs-honeycold-snitcher",
+  "slug": "honeycold-vs-snitcher-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-26",
+  "key": "review-myclawn",
+  "prog": "myclawn",
+  "slug": "myclawn-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "framer",
+  "b": "webflow",
+  "cat": "Design",
+  "date": "2026-12-26",
+  "key": "vs-framer-webflow",
+  "slug": "framer-vs-webflow-affiliate-program",
+  "type": "vs"
  }
 ]
