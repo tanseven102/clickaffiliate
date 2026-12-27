@@ -2190,5 +2190,37 @@
   "key": "vs-framer-webflow",
   "slug": "framer-vs-webflow-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-27",
+  "key": "review-shopify",
+  "prog": "shopify",
+  "slug": "shopify-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "ghost",
+  "b": "automattic",
+  "cat": "Content Management",
+  "date": "2026-12-27",
+  "key": "vs-ghost-automattic",
+  "slug": "ghost-vs-automattic-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-27",
+  "key": "review-snitcher",
+  "prog": "snitcher",
+  "slug": "snitcher-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "doculau",
+  "b": "calilio",
+  "cat": "Business Operations",
+  "date": "2026-12-27",
+  "key": "vs-doculau-calilio",
+  "slug": "doculau-vs-calilio-affiliate-program",
+  "type": "vs"
  }
 ]
