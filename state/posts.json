@@ -2222,5 +2222,34 @@
   "key": "vs-doculau-calilio",
   "slug": "doculau-vs-calilio-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "week-2026-53",
+  "slug": "new-affiliate-programs-week-53-2026",
+  "type": "week"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "review-timebuzzer",
+  "prog": "timebuzzer",
+  "slug": "timebuzzer-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "jrney",
+  "b": "adp",
+  "cat": "HR & Recruiting",
+  "date": "2026-12-28",
+  "key": "vs-jrney-adp",
+  "slug": "jrney-vs-adp-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "review-barepour",
+  "prog": "barepour",
+  "slug": "barepour-affiliate-program-review",
+  "type": "review"
  }
 ]
