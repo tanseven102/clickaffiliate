@@ -2251,5 +2251,37 @@
   "prog": "barepour",
   "slug": "barepour-affiliate-program-review",
   "type": "review"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "review-housecall-pro",
+  "prog": "housecall-pro",
+  "slug": "housecall-pro-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "softsync",
+  "b": "clearcrm",
+  "cat": "CRM",
+  "date": "2026-12-29",
+  "key": "vs-softsync-clearcrm",
+  "slug": "softsync-vs-clearcrm-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "review-insightful",
+  "prog": "insightful",
+  "slug": "insightful-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "iobit",
+  "b": "seed4me",
+  "cat": "Security",
+  "date": "2026-12-29",
+  "key": "vs-iobit-seed4me",
+  "slug": "iobit-vs-seed4me-affiliate-program",
+  "type": "vs"
  }
 ]
