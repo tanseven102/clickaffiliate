@@ -2283,5 +2283,37 @@
   "key": "vs-iobit-seed4me",
   "slug": "iobit-vs-seed4me-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-30",
+  "key": "review-fair-value-calculator",
+  "prog": "fair-value-calculator",
+  "slug": "fair-value-calculator-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "validemail",
+  "b": "stripo",
+  "cat": "Email Marketing",
+  "date": "2026-12-30",
+  "key": "vs-validemail-stripo",
+  "slug": "validemail-vs-stripo-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-30",
+  "key": "review-neuro-by-siteneuro",
+  "prog": "neuro-by-siteneuro",
+  "slug": "neuro-by-siteneuro-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "fair-value-calculator",
+  "b": "nyria",
+  "cat": "Finance",
+  "date": "2026-12-30",
+  "key": "vs-fair-value-calculator-nyria",
+  "slug": "fair-value-calculator-vs-nyria-affiliate-program",
+  "type": "vs"
  }
 ]
