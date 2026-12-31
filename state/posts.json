@@ -2315,5 +2315,37 @@
   "key": "vs-fair-value-calculator-nyria",
   "slug": "fair-value-calculator-vs-nyria-affiliate-program",
   "type": "vs"
+ },
+ {
+  "date": "2026-12-31",
+  "key": "review-validemail",
+  "prog": "validemail",
+  "slug": "validemail-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "quibbly",
+  "b": "honeycold",
+  "cat": "Sales",
+  "date": "2026-12-31",
+  "key": "vs-quibbly-honeycold",
+  "slug": "quibbly-vs-honeycold-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "date": "2026-12-31",
+  "key": "review-quibbly",
+  "prog": "quibbly",
+  "slug": "quibbly-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "omniconvert",
+  "b": "agencyanalytics",
+  "cat": "Analytics",
+  "date": "2026-12-31",
+  "key": "vs-omniconvert-agencyanalytics",
+  "slug": "omniconvert-vs-agencyanalytics-affiliate-program",
+  "type": "vs"
  }
 ]
