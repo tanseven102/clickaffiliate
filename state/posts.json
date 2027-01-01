@@ -2347,5 +2347,37 @@
   "key": "vs-omniconvert-agencyanalytics",
   "slug": "omniconvert-vs-agencyanalytics-affiliate-program",
   "type": "vs"
+ },
+ {
+  "cat": "AI",
+  "date": "2027-01-01",
+  "key": "best-ai-2027-01",
+  "slug": "best-ai-affiliate-programs-january-2027",
+  "thang": "2027-01",
+  "type": "best"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "review-hoaportal",
+  "prog": "hoaportal",
+  "slug": "hoaportal-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "riley",
+  "b": "cloudtalk",
+  "cat": "Customer Support",
+  "date": "2027-01-01",
+  "key": "vs-riley-cloudtalk",
+  "slug": "riley-vs-cloudtalk-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "cat": "Productivity",
+  "date": "2027-01-01",
+  "key": "best-productivity-2027-01",
+  "slug": "best-productivity-affiliate-programs-january-2027",
+  "thang": "2027-01",
+  "type": "best"
  }
 ]
