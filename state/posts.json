@@ -2379,5 +2379,37 @@
   "slug": "best-productivity-affiliate-programs-january-2027",
   "thang": "2027-01",
   "type": "best"
+ },
+ {
+  "cat": "Marketing",
+  "date": "2027-01-02",
+  "key": "best-marketing-2027-01",
+  "slug": "best-marketing-affiliate-programs-january-2027",
+  "thang": "2027-01",
+  "type": "best"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "review-scamanot",
+  "prog": "scamanot",
+  "slug": "scamanot-affiliate-program-review",
+  "type": "review"
+ },
+ {
+  "a": "socialfaktory",
+  "b": "trypost",
+  "cat": "Social Media",
+  "date": "2027-01-02",
+  "key": "vs-socialfaktory-trypost",
+  "slug": "socialfaktory-vs-trypost-affiliate-program",
+  "type": "vs"
+ },
+ {
+  "cat": "Developer Tools",
+  "date": "2027-01-02",
+  "key": "best-developer-tools-2027-01",
+  "slug": "best-developer-tools-affiliate-programs-january-2027",
+  "thang": "2027-01",
+  "type": "best"
  }
 ]
